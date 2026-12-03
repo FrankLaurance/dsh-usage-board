@@ -60,5 +60,5 @@ git clone https://github.com/FrankLaurance/dsh-usage-board.git \
 
 - GitHub 仓库：<https://github.com/FrankLaurance/dsh-usage-board>
 - GitHub 安装/更新说明：[INSTALL.md](INSTALL.md)；离线 zip 说明：[share/INSTALL.md](share/INSTALL.md)。
-- 打包命令：在仓库根目录运行 `./scripts/pack-usage-board.sh`，生成 `usage-board/share/dsh-usage-board-<version>.zip`。
+- 打包命令：在本仓库根目录运行 `./scripts/pack-share.sh`，生成 `share/dsh-usage-board-<version>.zip`。
 - 更新方式：本地 clone 用 `git pull --ff-only` + 完全重启 DSH；zip 安装则替换同路径内容后重启。Plugins 页面不会显示 **Versions/更新**，版本号显示在面板标题旁。

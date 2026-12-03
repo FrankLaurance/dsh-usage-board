@@ -1,0 +1,4 @@
+- insert:
+    - id: usage-board
+      name: '@local/usage-board'
+      config: {}

@@ -5,7 +5,7 @@ window.__ModuleLoader__.load({
     const h = React.createElement
 
     const KEY = 'usageBoard'
-    const CLIENT_VERSION = '0.3.0'
+    const CLIENT_VERSION = '0.4.0'
     const MAX_CONCURRENT_PROJECTION_READS = 3
 
     const EN = {

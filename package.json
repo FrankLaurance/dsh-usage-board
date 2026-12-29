@@ -1,6 +1,6 @@
 {
   "name": "@local/usage-board",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "private": true,
   "type": "module",
   "description": "Account balance and per-session token usage with daily/model trends, estimated CNY cost, and budget alerts.",
@@ -37,7 +37,7 @@
     }
   },
   "engines": {
-    "dsh": ">=0.2.2-rc.5 <0.3.0"
+    "dsh": ">=0.2.2-rc.5 <0.5.0"
   },
   "repository": {
     "type": "git",
